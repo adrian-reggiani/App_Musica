@@ -1,4 +1,3 @@
-App de música – Diseño UX/UI
 # App de música – Diseño UX/UI
 
 Diseño de una aplicación de reproducción de música que responde a las necesidades de dos usuarios. Proyecto académico individual de la Tecnicatura Superior en Desarrollo de Software (ISTEA).
