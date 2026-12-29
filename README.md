@@ -3,7 +3,7 @@ App de música – Diseño UX/UI
 
 Diseño de una aplicación de reproducción de música que responde a las necesidades de dos usuarios. Proyecto académico individual de la Tecnicatura Superior en Desarrollo de Software (ISTEA).
 
-**[▶ Ver prototipo interactivo](https://www.figma.com/proto/K0dU8qbL7uxOSESUWJNNaE/App_Musica?node-id=2-3088)** | **[Ver proceso de diseño](https://www.figma.com/design/K0dU8qbL7uxOSESUWJNNaE/App_Musica?node-id=0-1)**
+**[▶ Ver prototipo interactivo](https://www.figma.com/proto/K0dU8qbL7uxOSESUWJNNaE/App_Musica?node-id=2-3088)** | **[Ver proceso de diseño](https://www.figma.com/design/K0dU8qbL7uxOSESUWJNNaE/App_Musica?node-id=0-1&p=f&t=ozoaMOZpTR7bpk8a-0)**
 
 ## Funcionalidades
 - Modo Descubrimiento
